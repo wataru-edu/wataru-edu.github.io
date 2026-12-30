@@ -87,6 +87,42 @@ const events = [
     sortDate: "2026-11-29",
     start: "20261129T100000",
     end: "20261129T120000"
+  },
+  {
+    type: "in-person",
+    typeLabel: "対面",
+    date: "1月31日（日）",
+    time: "10:00〜12:00",
+    title: "先生たちの学び場",
+    description: "先生同士で、日々の教室のことを話しながら学ぶ時間です。",
+    place: "ONVO SALON URAWA",
+    sortDate: "2027-01-31",
+    start: "20270131T100000",
+    end: "20270131T120000"
+  },
+  {
+    type: "in-person",
+    typeLabel: "対面",
+    date: "2月20日（土）",
+    time: "10:00〜12:00",
+    title: "先生たちの学び場",
+    description: "先生同士で、日々の教室のことを話しながら学ぶ時間です。",
+    place: "ONVO SALON URAWA",
+    sortDate: "2027-02-20",
+    start: "20270220T100000",
+    end: "20270220T120000"
+  },
+  {
+    type: "in-person",
+    typeLabel: "対面",
+    date: "3月21日（日）",
+    time: "10:00〜12:30",
+    title: "先生たちの学び場（教材活用）",
+    description: "教材活用をテーマに、先生同士で学ぶ時間です。会場は決まり次第お知らせします。",
+    place: "会場未定",
+    sortDate: "2027-03-21",
+    start: "20270321T100000",
+    end: "20270321T123000"
   }
 ];
 

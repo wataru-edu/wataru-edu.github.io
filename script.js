@@ -123,6 +123,48 @@ const events = [
     sortDate: "2027-03-21",
     start: "20270321T100000",
     end: "20270321T123000"
+  },
+  {
+    type: "in-person",
+    typeLabel: "対面",
+    date: "4月4日（日）",
+    time: "10:30〜12:30",
+    title: "いろどり春フェス 第1回",
+    description: "春フェスの第1回です。会場や詳しい内容は決まり次第お知らせします。",
+    place: "会場未定",
+    sortDate: "2027-04-04",
+    start: "20270404T103000",
+    end: "20270404T123000",
+    special: true,
+    specialLabel: "春フェス"
+  },
+  {
+    type: "in-person",
+    typeLabel: "対面",
+    date: "4月11日（日）",
+    time: "10:30〜12:30",
+    title: "いろどり春フェス 第2回",
+    description: "春フェスの第2回です。会場や詳しい内容は決まり次第お知らせします。",
+    place: "会場未定",
+    sortDate: "2027-04-11",
+    start: "20270411T103000",
+    end: "20270411T123000",
+    special: true,
+    specialLabel: "春フェス"
+  },
+  {
+    type: "in-person",
+    typeLabel: "対面",
+    date: "4月18日（日）",
+    time: "10:30〜12:30",
+    title: "いろどり春フェス 第3回",
+    description: "春フェスの第3回です。会場や詳しい内容は決まり次第お知らせします。",
+    place: "会場未定",
+    sortDate: "2027-04-18",
+    start: "20270418T103000",
+    end: "20270418T123000",
+    special: true,
+    specialLabel: "春フェス"
   }
 ];
 
